@@ -32,18 +32,18 @@ html body.home-theme .hero-photo img{display:block!important;width:min(86vw,340p
 html body.home-theme .service-showcase{width:100%!important;max-width:100%!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box!important}
 }
 </style>
-<style id="christmas-2026">
-.christmas-banner[hidden]{display:none!important}
-.christmas-banner{position:relative;overflow:hidden;text-align:center;padding:20px 16px;color:white;background:linear-gradient(110deg,#145b3c,#8b1538,#4b0b78);border-bottom:3px solid #f5cf65}
-.christmas-banner strong{position:relative;display:block;font-family:Arial,Helvetica,sans-serif;font-size:clamp(23px,3.2vw,42px);font-weight:800;line-height:1.2;color:#fff4c4}
-.christmas-banner .holiday-decor{position:relative;margin-top:8px;font-size:18px;line-height:1.2}
-.christmas-banner p{position:relative}
-@media(max-width:700px){.christmas-banner{padding:16px 12px}}
-.christmas-banner p{margin:8px 0 0;font-size:clamp(14px,2vw,18px)}
-.christmas-banner .flakes{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-.christmas-banner .flakes span{position:absolute;top:-24px;color:white;opacity:.6;animation:ptf-snow 8s linear infinite}
-@keyframes ptf-snow{to{transform:translateY(190px) rotate(90deg)}}
-@media(prefers-reduced-motion:reduce){.christmas-banner .flakes{display:none}}
+<style id="new-year-2027">
+.new-year-banner[hidden]{display:none!important}
+.new-year-banner{position:relative;overflow:hidden;text-align:center;padding:20px 16px;color:white;background:linear-gradient(110deg,#4b0b78,#a31978,#4b0b78);border-bottom:3px solid #f5cf65}
+.new-year-banner strong{position:relative;display:block;font-family:Arial,Helvetica,sans-serif;font-size:clamp(23px,3.2vw,42px);font-weight:800;line-height:1.2;color:#fff4c4}
+.new-year-banner .holiday-decor{position:relative;margin-top:8px;font-size:18px;line-height:1.2}
+.new-year-banner p{position:relative}
+@media(max-width:700px){.new-year-banner{padding:16px 12px}}
+.new-year-banner p{margin:8px 0 0;font-size:clamp(14px,2vw,18px)}
+.new-year-banner .confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.new-year-banner .confetti span{position:absolute;top:-24px;color:#ffe7a0;opacity:.75;animation:ptf-confetti 8s linear infinite}
+@keyframes ptf-confetti{to{transform:translateY(190px) rotate(90deg)}}
+@media(prefers-reduced-motion:reduce){.new-year-banner .confetti{display:none}}
 </style>
 </head>
 <body class="home-theme">
@@ -52,8 +52,8 @@ html body.home-theme .service-showcase{width:100%!important;max-width:100%!impor
 <div class="links"><a class="active" href="./index.html">HOME</a><a href="./services.html">SERVICES</a><a href="./bundles.html">BUNDLES</a><a href="./gallery.html">GALLERY</a><a href="./government.html">GOV EVENTS</a><a href="./ratings.html">RATINGS</a><a href="./about.html">ABOUT US</a><a href="./contact.html">CONTACT</a></div>
 </nav></header>
 <main>
-<section class="christmas-banner" id="christmas-banner" hidden><div class="flakes" aria-hidden="true"><span style="left:4%;animation-delay:-0s">❄</span><span style="left:12%;animation-delay:-0.71s">❄</span><span style="left:20%;animation-delay:-1.42s">❄</span><span style="left:28%;animation-delay:-2.13s">❄</span><span style="left:36%;animation-delay:-2.84s">❄</span><span style="left:44%;animation-delay:-3.55s">❄</span><span style="left:52%;animation-delay:-4.26s">❄</span><span style="left:60%;animation-delay:-4.97s">❄</span><span style="left:68%;animation-delay:-5.68s">❄</span><span style="left:76%;animation-delay:-6.39s">❄</span><span style="left:84%;animation-delay:-7.1s">❄</span><span style="left:92%;animation-delay:-7.81s">❄</span></div><strong>🎄 Merry Christmas from Party Time Fun! 🎄</strong><p>Wishing you and your family a joyful holiday filled with smiles, sparkle and fun!</p><div class="holiday-decor" aria-hidden="true">✨ 🔴 ❄ 🟢 ✨</div></section>
-<script>(function(){var banner=document.getElementById('christmas-banner');function refresh(){var day=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());var p={};day.forEach(function(x){p[x.type]=x.value});banner.hidden=!(p.year==='2026'&&p.month==='12'&&Number(p.day)>=3&&Number(p.day)<=25);}refresh();setInterval(refresh,60000);})();</script>
+<section class="new-year-banner" id="new-year-banner" hidden><div class="confetti" aria-hidden="true"><span style="left:4%;animation-delay:-0s">✦</span><span style="left:12%;animation-delay:-0.71s">✦</span><span style="left:20%;animation-delay:-1.42s">✦</span><span style="left:28%;animation-delay:-2.13s">✦</span><span style="left:36%;animation-delay:-2.84s">✦</span><span style="left:44%;animation-delay:-3.55s">✦</span><span style="left:52%;animation-delay:-4.26s">✦</span><span style="left:60%;animation-delay:-4.97s">✦</span><span style="left:68%;animation-delay:-5.68s">✦</span><span style="left:76%;animation-delay:-6.39s">✦</span><span style="left:84%;animation-delay:-7.1s">✦</span><span style="left:92%;animation-delay:-7.81s">✦</span></div><strong>🎉 Happy New Year 2027 from Party Time Fun! 🎉</strong><p>Wishing you and your family a wonderful new year filled with smiles, sparkle and fun!</p><div class="holiday-decor" aria-hidden="true">✨ 🎊 🎆 🎊 ✨</div></section>
+<script>(function(){var banner=document.getElementById('new-year-banner');function refresh(){var day=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());var p={};day.forEach(function(x){p[x.type]=x.value});banner.hidden=!((p.year==='2026'&&p.month==='12'&&Number(p.day)>=30)||(p.year==='2027'&&p.month==='01'&&Number(p.day)<=7));}refresh();setInterval(refresh,60000);})();</script>
 <section class="color-hero"><div class="color-inner">
 <div class="hero-logo-card"><picture><source media="(max-width:700px)" srcset="./logo-transparent-mobile.webp?v=20260824-1"><img src="./logo-transparent.webp?v=20260819-3" alt="Party Time Fun Face Painting logo" loading="eager" fetchpriority="high" decoding="async"></picture></div>
 <div class="hero-copy"><div class="service-line">FACE PAINTING <span>●</span> BALLOON TWISTING <span>●</span> GLITTER BAR <span>●</span> &amp; MORE</div><h1><span class="headline-first">Making Every Event</span><strong>More Colorful!</strong></h1><p>Bringing smiles, sparkle and creativity to parties and events across</p><div class="central">Central Texas!</div></div>
